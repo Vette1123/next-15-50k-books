@@ -54,4 +54,4 @@ The seed script relies on Bun (`bun run ./scripts/seed.mjs`); install it from [b
 
 ## 🙌 Credits
 
-Built by [Mohamed Gado](https://mohamedgado.com).
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/next-15-50k-books)).
